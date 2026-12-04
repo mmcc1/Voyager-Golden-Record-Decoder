@@ -1,9 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 15
-VisualStudioVersion = 15.0.27703.2018
+# Visual Studio Version 18
+VisualStudioVersion = 18.11.12328.437 stable
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VoyagerImageDecoder", "VoyagerImageDecoder\VoyagerImageDecoder.csproj", "{7036BFD9-E55E-428F-9E8A-8CE6BBE933CC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VoyagerDecoder", "VoyagerDecoder\VoyagerDecoder.csproj", "{74BC39B2-38CB-4FC1-9D57-E6B5FEC35C0D}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,10 +11,10 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{7036BFD9-E55E-428F-9E8A-8CE6BBE933CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{7036BFD9-E55E-428F-9E8A-8CE6BBE933CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{7036BFD9-E55E-428F-9E8A-8CE6BBE933CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{7036BFD9-E55E-428F-9E8A-8CE6BBE933CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{74BC39B2-38CB-4FC1-9D57-E6B5FEC35C0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74BC39B2-38CB-4FC1-9D57-E6B5FEC35C0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74BC39B2-38CB-4FC1-9D57-E6B5FEC35C0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74BC39B2-38CB-4FC1-9D57-E6B5FEC35C0D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
