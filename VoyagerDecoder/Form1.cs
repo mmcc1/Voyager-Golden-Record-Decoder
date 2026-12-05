@@ -4,7 +4,7 @@ namespace VoyagerDecoder
 {
     public partial class Form1 : Form
     {
-        VoyagerReader6 vr;
+        VoyagerReader7 vr;
 
         public Form1()
         {
@@ -35,7 +35,7 @@ namespace VoyagerDecoder
             };
 
 
-            vr = new VoyagerReader6();
+            vr = new VoyagerReader7();
             Tuple<List<Bitmap>, List<Bitmap>> images = vr.ExtractImages(imageLocations, @"C:\voyager\384kHzStereo.wav", 3400);
 
             pictureBox1.Image = images.Item1[0];
